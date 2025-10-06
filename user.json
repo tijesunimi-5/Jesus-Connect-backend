@@ -1,0 +1,31 @@
+[
+  {
+    "id": 726805,
+    "name": "Tijesunimi idowu",
+    "email": "tijesunimiidowu16@gmail.com",
+    "password": "$2b$10$m8J0/inVewsRPYEkqW7ZPORMLQLSs4hl5pCvA9kdPmWf.e/ddMede",
+    "role": "user",
+    "logged": true,
+    "confirmed": false
+  },
+  {
+    "id": 558922,
+    "name": "",
+    "email": "tj@gmail.com",
+    "password": "$2b$10$TxiZILhu6/8VspKStoNBGuvXR9qz7mnz4QkHt0SiFzIX3/kosYZ2W",
+    "role": "user",
+    "logged": true,
+    "confirmed": true,
+    "secret": "040405"
+  },
+  {
+    "id": 992144,
+    "name": "",
+    "email": "sam@gmail.com",
+    "password": "$2b$10$/EG8ht3LbDaysMuKrTSOTOErVB5eJg3kAnBY1dVPC3cAQBTkHkmti",
+    "role": "user",
+    "logged": true,
+    "confirmed": true,
+    "secret": "040405"
+  }
+]
